@@ -8,10 +8,14 @@
 
 - 모르는 개념이 있거나 질문사항이 있으면 부담가지지 말고 물어보세요 (같이 해결할 때 더 도움이 많이 됩니다.)
 
-## 📁 Directory
-- use-case diagram
-    - [use-case model]()
 
+## 📁 Directory
+
+- [use-case model](https://github.com/minsungbyun/do-good-feel-good/wiki/use-case-model)
+
+
+## 📁 회의록
+- [21-08-11]()
 
 
 
