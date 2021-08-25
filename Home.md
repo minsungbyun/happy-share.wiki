@@ -19,7 +19,7 @@
 - [21-08-21](https://github.com/minsungbyun/happy-share/wiki/21%EB%85%84-08%EC%9B%94-21%EC%9D%BC)
 - [21-08-23](https://github.com/minsungbyun/happy-share/wiki/21%EB%85%84-08%EC%9B%94-23%EC%9D%BC)
 - [21-08-24](https://github.com/minsungbyun/happy-share/wiki/21%EB%85%84-08%EC%9B%94-24%EC%9D%BC)
-- [21-08-15]()
+- [21-08-25](https://github.com/minsungbyun/happy-share/wiki/21%EB%85%84-08%EC%9B%94-25%EC%9D%BC)
 - [21-08-16]()
 - [21-08-17]()
 - [21-08-18]()
