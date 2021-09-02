@@ -29,6 +29,8 @@
 - [21-08-30](https://github.com/minsungbyun/happy-share/wiki/21%EB%85%84-08%EC%9B%94-30%EC%9D%BC)
 - [21-08-31](https://github.com/minsungbyun/happy-share/wiki/21%EB%85%84-08%EC%9B%94-31%EC%9D%BC)
 - [21-09-01](https://github.com/minsungbyun/happy-share/wiki/21%EB%85%84-09%EC%9B%94-01%EC%9D%BC)
+- [21-09-02]()
+
 ### Commit할 때 아래와 같이 해주세요
 
 ```
